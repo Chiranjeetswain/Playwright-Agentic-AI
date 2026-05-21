@@ -1,0 +1,35 @@
+- generic [ref=e3]:
+  - generic:
+    - complementary [ref=e4]:
+      - navigation "Sidepanel" [ref=e5]:
+        - generic [ref=e6]
+        - generic [ref=e10]
+    - banner [ref=e110]:
+      - generic [ref=e111]:
+        - generic [ref=e112]
+        - link "Upgrade" [ref=e116]:
+          - /url: https://orangehrm.com/open-source/upgrade-to-advanced
+        - list [ref=e123]
+      - navigation "Topbar Menu" [ref=e130]:
+        - list [ref=e131]
+  - generic [ref=e139]:
+    - generic [ref=e142]:
+      - heading "Add Candidate" [level=6] [ref=e143]
+      - separator [ref=e144]
+      - generic [ref=e145]:
+        - generic [ref=e149]
+        - generic [ref=e165]
+        - generic [ref=e175]
+        - generic [ref=e191]
+        - generic [ref=e203]
+        - generic [ref=e222]
+        - generic [ref=e230]
+        - separator [ref=e239]
+        - generic [ref=e240]
+    - generic [ref=e244]:
+      - paragraph [ref=e245]: OrangeHRM OS 5.8
+      - paragraph [ref=e246]:
+        - text: © 2005 - 2026
+        - link "OrangeHRM, Inc" [ref=e247] [cursor=pointer]:
+          - /url: http://www.orangehrm.com
+        - text: . All rights reserved.
